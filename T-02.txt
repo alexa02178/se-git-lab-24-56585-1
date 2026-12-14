@@ -1,0 +1,8 @@
+T-02: Property Search by Location
+
+As a Tenant,
+I want to search for rental properties by location,
+So that I can find houses in my preferred area.
+
+Acceptance Criteria
+Properties matching the selected location are displayed.
