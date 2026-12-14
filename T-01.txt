@@ -1,0 +1,9 @@
+T-01: Tenant Profile Management
+
+User Story
+As a Tenant,
+I want to create and update my personal profile,
+So that I can manage my personal information.
+
+Acceptance Criteria
+Tenant profile is successfully created and updated.
